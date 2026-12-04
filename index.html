@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A free, open-source prompt library for everyday AI workflows.">
+  <title>OpenSource AI Toolkit · Prompt Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">✳</span> OpenSource AI Toolkit</a>
+    <a class="github-link" href="https://github.com/Qeelson/opensource-ai-toolkit" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">FREE · OPEN SOURCE · NO API KEY</p>
+      <h1>Make AI work<br><span>better for you.</span></h1>
+      <p class="intro">A practical collection of small tools for getting more out of the AI assistants you already use.</p>
+      <div class="hero-tags"><span>Private by design</span><span>Runs in your browser</span><span>Community built</span></div>
+    </section>
+    <section class="studio">
+      <div class="section-heading"><div><p class="eyebrow">TOOL 01</p><h2>Prompt Studio</h2></div><span class="count" id="count">0 prompts</span></div>
+      <p class="muted">Find a starting point, make it yours, then copy it into your AI assistant.</p>
+      <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search prompts..." aria-label="Search prompts"></label>
+      <nav class="filters" id="filters" aria-label="Filter prompts"></nav>
+      <div class="prompt-grid" id="prompts"></div>
+    </section>
+    <section class="custom">
+      <div><p class="eyebrow">MAKE IT YOURS</p><h2>Your own prompt</h2><p class="muted">Write and save a prompt locally in this browser.</p></div>
+      <form id="custom-form">
+        <input id="custom-title" placeholder="Prompt title" maxlength="70" required>
+        <select id="custom-category" aria-label="Prompt category"><option>Writing</option><option>Development</option><option>Learning</option><option>Productivity</option></select>
+        <textarea id="custom-body" placeholder="Write your prompt..." rows="5" required></textarea>
+        <button type="submit">Save prompt</button>
+      </form>
+      <p class="small-note">Your saved prompts stay on this device. Clearing browser data may remove them.</p>
+    </section>
+    <footer><span>Built in the open. Made to be useful.</span><a href="https://github.com/Qeelson/opensource-ai-toolkit">Contribute on GitHub ↗</a></footer>
+  </main>
+  <dialog id="editor">
+    <form method="dialog" class="dialog-head"><h3>Customize prompt</h3><button class="close" aria-label="Close">×</button></form>
+    <label for="edit-text">Edit the prompt before copying</label>
+    <textarea id="edit-text" rows="9"></textarea>
+    <div class="dialog-actions"><button type="button" class="secondary" id="copy-edit">Copy prompt</button><button type="button" id="copy-close">Copy & close</button></div>
+    <p class="small-note" id="copy-status" aria-live="polite"></p>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
